@@ -106,8 +106,11 @@ export async function investigateStage({ state, queue, llm, tools, trace }) {
           validate: (j) => { if (!Array.isArray(j.actions)) throw new Error('actions missing'); },
           maxTokens: 4000
         });
-        actions = out.actions.filter((a) => TOOL_BRIEF.some(([n]) => n === a.tool) && modelItems.some((m) => m.txn_id === a.txn_id));
-        for (const rest of open.slice(config.investigatorModelItems)) actions.push(...ladder(rest));
+        const fromModel = out.actions.filter((a) => TOOL_BRIEF.some(([n]) => n === a.tool) && modelItems.some((m) => m.txn_id === a.txn_id));
+        // The model's calls are added on top of the fixed ladder, never in place
+        // of it: a line always gets the baseline evidence, and the model decides
+        // what else is worth asking.
+        actions = [...open.flatMap((i) => ladder(i)), ...fromModel];
         modelRounds += 1;
       } catch (err) {
         events.push({ agent: 'investigator', kind: 'warning', text: `model unavailable in round ${rounds}, falling back to the fixed ladder (${String(err.message).slice(0, 100)})` });
@@ -122,7 +125,7 @@ export async function investigateStage({ state, queue, llm, tools, trace }) {
     const byTxn = new Map();
     for (const a of actions) {
       const list = byTxn.get(a.txn_id) || [];
-      if (list.length < config.investigatorToolsPerRound) list.push(a);
+      if (list.length < config.investigatorToolsPerRound + 1) list.push(a);
       byTxn.set(a.txn_id, list);
     }
 
