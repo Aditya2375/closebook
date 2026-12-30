@@ -9,8 +9,8 @@
     "node": "22.x"
   },
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js",
+    "dev": "node scripts/dev.js",
+    "start": "node scripts/dev.js",
     "generate": "node scripts/generate_dataset.js",
     "bench": "node scripts/benchmark.js",
     "test": "node --test",
