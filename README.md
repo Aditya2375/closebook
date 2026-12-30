@@ -2,6 +2,8 @@
 
 An agent that closes a month of books and can prove every line it closes.
 
+**Live:** https://closebook-3y3e.onrender.com (free instance, first load takes a few seconds)
+
 Closebook reconciles a bank statement against the sales invoices and purchase bills of a small business. It matches what it can prove, classifies what needs no document, and stops on everything else with the evidence it collected and a recommendation. The output is a close pack an accountant can sign, a journal export, and an append-only decisions ledger.
 
 The point is not that it matches transactions. The point is that a match is only recorded when a second, blind pass can re-derive it from the source rows. Everything else is escalated. On the shipped ledger it closes 94.1% of lines with 100% precision on what it confirms, and escalates 100% of the twelve problems planted in the data.
