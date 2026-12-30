@@ -48,7 +48,8 @@ export function buildTools(ctx) {
       description: 'List documents for one party that no other transaction has settled yet.',
       args: { party: 'string', side: 'sales|purchase' },
       run: ({ party, side }) => {
-        const pool = side === 'sales' ? invoices : bills;
+        const want = /sales|receiv|credit|incoming/i.test(String(side)) ? 'sales' : 'purchase';
+        const pool = want === 'sales' ? invoices : bills;
         return pool
           .filter((d) => similarity(party, d.customer || d.vendor) > 0.34 && !ctx.isSettled(d.invoice_no || d.bill_no))
           .slice(0, 12)

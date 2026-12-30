@@ -89,7 +89,7 @@ function renderExceptions() {
   $('exceptionList').innerHTML = list.map((d) => {
     const t = state.txns.find((x) => x.txn_id === d.txn_id);
     const tag = d.vetoed ? 'vetoed' : d.klass;
-    return `<details class="exc"><summary><span>${d.txn_id}</span><span class="src">${esc(d.klass)}</span><span class="amt">${fmt(t.debit || t.credit)}</span><span class="tag">${esc(tag)}</span></summary>
+    return `<details class="exc"><summary><span>${d.txn_id}</span><span class="amt">${fmt(t.debit || t.credit)}</span><span class="tag">${esc(tag)}</span></summary>
       <div class="body">
         <div class="narration">${esc(t.narration)}</div>
         <p>${esc(d.note || 'No document fits this line.')}</p>
@@ -111,7 +111,7 @@ function renderVerify() {
   $('verifyList').innerHTML = `<p class="hint">${verified.length} claims proved against the source rows, ${vetoed.length} vetoed.</p>` +
     vetoed.map((d) => {
       const t = state.txns.find((x) => x.txn_id === d.txn_id);
-      return `<details class="exc"><summary><span>${d.txn_id}</span><span class="src">${esc(d.klass)}</span><span class="amt">${fmt(t.debit || t.credit)}</span><span class="tag">vetoed</span></summary><div class="body"><div class="narration">${esc(t.narration)}</div>${checkList(d.checks)}</div></details>`;
+      return `<details class="exc"><summary><span>${d.txn_id}</span><span class="amt">${fmt(t.debit || t.credit)}</span><span class="tag">vetoed</span></summary><div class="body"><div class="narration">${esc(t.narration)}</div>${checkList(d.checks)}</div></details>`;
     }).join('');
 }
 
