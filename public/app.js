@@ -62,9 +62,9 @@ function addDecisionEvents(events) {
 
 function renderMetrics(m, llmCalls, toolCalls) {
   if (!m) return;
-  $('mCoverage').textContent = `${m.coverage}%`;
+  $('mCoverage').textContent = m.coverage === undefined || m.coverage === null ? '—' : `${m.coverage}%`;
   $('mPrecision').textContent = m.precision === null || m.precision === undefined ? '—' : `${m.precision}%`;
-  $('mRecall').textContent = m.exception_recall === undefined ? `${m.exceptions}` : `${m.exception_recall}%`;
+  $('mRecall').textContent = m.exception_recall === undefined ? (m.exceptions === undefined ? '—' : `${m.exceptions}`) : `${m.exception_recall}%`;
   $('mLlm').textContent = llmCalls;
   $('mTools').textContent = toolCalls;
   $('excCount').textContent = m.exceptions;
