@@ -36,6 +36,14 @@ function json(res, code, body) {
 export function createRouter() {
   return async function route(req, res, body) {
     const url = new URL(req.url, 'http://localhost');
+    // /api/run is the single write endpoint: the cmd field picks the operation.
+    if (url.pathname === '/api/run' && body && body.cmd) {
+      url.pathname = body.cmd === 'start' ? '/api/run/start'
+        : body.cmd === 'stage' ? '/api/run/stage'
+        : body.cmd === 'resolve' ? '/api/run/resolve'
+        : body.cmd === 'export' ? '/api/export'
+        : '/api/unknown';
+    }
     const ip = (req.headers['x-forwarded-for'] || '').split(',')[0] || req.socket?.remoteAddress || 'local';
 
     if (url.pathname === '/api/health') {
