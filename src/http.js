@@ -7,7 +7,12 @@ import { makeLlm } from './llm.js';
 import { config } from './config.js';
 
 const DATASET_DIR = path.join(process.cwd(), 'data', 'ledgerworks-nov-2026');
-const LABELS = loadDataset(DATASET_DIR).truth;
+let labelsCache = null;
+function labels() {
+  if (labelsCache) return labelsCache;
+  try { labelsCache = loadDataset(DATASET_DIR).truth; } catch { labelsCache = null; }
+  return labelsCache;
+}
 const buckets = new Map();
 
 function rateLimit(ip) {
@@ -62,7 +67,7 @@ export function createRouter() {
       const events = [];
       const llm = makeLlm({ budget: config.llmCallsPerRun, trace: (e) => events.push(e) });
       // The labels stay on the server: the browser never sees the answer key.
-      const withLabels = { ...state, truth: state.truth || LABELS };
+      const withLabels = { ...state, truth: state.truth || labels() };
       try {
         const out = await runStage({ state: withLabels, stage, llm });
         const { truth, ...clientState } = out.state;
@@ -91,7 +96,7 @@ export function createRouter() {
       if (alias_from && alias_to) {
         state.learned_aliases = { ...(state.learned_aliases || {}), [alias_from]: alias_to };
       }
-      state.metrics = scoreRun({ ...state, truth: state.truth || LABELS });
+      state.metrics = scoreRun({ ...state, truth: state.truth || labels() });
       const { truth, ...clientState } = state;
       return json(res, 200, { state: clientState });
     }
