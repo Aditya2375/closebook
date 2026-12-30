@@ -1,6 +1,7 @@
 {
   "version": 2,
-  "outputDirectory": "public",
+  "buildCommand": "node scripts/build.js",
+  "outputDirectory": "dist",
   "functions": {
     "api/[...path].js": { "maxDuration": 60, "includeFiles": "data/**" }
   }
