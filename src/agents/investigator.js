@@ -84,18 +84,19 @@ export async function investigateStage({ state, queue, llm, tools, trace }) {
     const open = items.filter((i) => !i.done);
     if (!open.length) break;
     let actions = null;
-    if (llm) {
+    const modelItems = open.slice(0, config.investigatorModelItems);
+    if (llm && rounds === 1 && modelItems.length) {
       try {
-        const payload = open.map((i) => {
+        const payload = modelItems.map((i) => {
           const t = txnById.get(i.txn_id);
           return {
             txn_id: i.txn_id,
             date: t.date,
             amount: Number(t.debit || t.credit),
             direction: t.credit ? 'credit into the bank' : 'debit from the bank',
-            narration: t.narration,
+            narration: String(t.narration).slice(0, 120),
             counterparty: t.counterparty,
-            evidence: i.observations.slice(-3)
+            seen: i.observations.slice(1).map((o) => `${o.tool}: ${(o.result || []).length} row(s)${o.result && o.result[0] && o.result[0].doc ? ' (' + o.result[0].doc + ')' : ''}`)
           };
         });
         const out = await llm.call({
@@ -103,9 +104,10 @@ export async function investigateStage({ state, queue, llm, tools, trace }) {
           system: 'You are the investigator of a reconciliation agent. For each open bank line, choose the next tool calls that would settle it, or choose none when the evidence is already enough. Tools: ' + TOOL_BRIEF.map(([n, a]) => `${n}${a}`).join(', ') + '. Never use a tool that is not listed. Reply JSON only: {"actions":[{"txn_id":"TXN0001","tool":"find_batch_documents","args":{"txn_id":"TXN0001"}}]}',
           user: JSON.stringify({ lines: payload }),
           validate: (j) => { if (!Array.isArray(j.actions)) throw new Error('actions missing'); },
-          maxTokens: 2500
+          maxTokens: 4000
         });
-        actions = out.actions.filter((a) => TOOL_BRIEF.some(([n]) => n === a.tool));
+        actions = out.actions.filter((a) => TOOL_BRIEF.some(([n]) => n === a.tool) && modelItems.some((m) => m.txn_id === a.txn_id));
+        for (const rest of open.slice(config.investigatorModelItems)) actions.push(...ladder(rest));
         modelRounds += 1;
       } catch (err) {
         events.push({ agent: 'investigator', kind: 'warning', text: `model unavailable in round ${rounds}, falling back to the fixed ladder (${String(err.message).slice(0, 100)})` });

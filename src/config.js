@@ -10,7 +10,8 @@ export const config = {
   investigatorMaxRounds: 3,
   investigatorToolsPerRound: 2,
   investigateQueueCap: 60,
-  llmTimeoutMs: 7000,
+  investigatorModelItems: 8,
+  llmTimeoutMs: 22000,
   llmCallsPerRun: 12,
   maxNarrationBatch: 24
 };

@@ -49,7 +49,14 @@ export function makeLlm({ trace = () => {}, budget = config.llmCallsPerRun } = {
       const body = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(`${provider.name} ${res.status}: ${(body.error && (body.error.message || body.error)) || 'request failed'}`);
       const choice = (body.choices || [])[0] || {};
-      const content = (choice.message && choice.message.content) || '';
+      let content = (choice.message && choice.message.content) || '';
+      if (!content && choice.message && choice.message.reasoning_content) {
+        // Some reasoning models put the answer in the reasoning field when they
+        // run out of completion budget. Take the JSON if it is there.
+        const reasoning = String(choice.message.reasoning_content);
+        const brace = reasoning.lastIndexOf('{"actions"');
+        if (brace >= 0) content = reasoning.slice(brace);
+      }
       if (!content) throw new Error(`${provider.name}: empty completion`);
       state.promptTokens += (body.usage && body.usage.prompt_tokens) || 0;
       state.completionTokens += (body.usage && body.usage.completion_tokens) || 0;
