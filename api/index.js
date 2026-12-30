@@ -1,9 +1,14 @@
 // Vercel serverless entry point. Everything under /api is handled here.
-import { createRouter, readBody } from '../src/http.js';
-
-const router = createRouter();
-
+// The router is imported lazily so a load-time failure comes back as a readable
+// error instead of an empty 500 from the platform.
 export default async function handler(req, res) {
-  const body = req.method === 'POST' ? await readBody(req) : {};
-  return router(req, res, body);
+  try {
+    const { createRouter, readBody } = await import('../src/http.js');
+    const router = createRouter();
+    const body = req.method === 'POST' ? await readBody(req) : {};
+    return await router(req, res, body);
+  } catch (err) {
+    res.writeHead(500, { 'Content-Type': 'application/json' });
+    res.end(JSON.stringify({ error: String((err && err.stack) || err).slice(0, 1200) }));
+  }
 }
