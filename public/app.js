@@ -18,7 +18,10 @@ const fmt = (n) => Number(n || 0).toLocaleString('en-IN', { maximumFractionDigit
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 async function post(path, body) {
-  const res = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const target = path.startsWith('/api/run/') ? '/api/run' : path === '/api/export' ? '/api/run' : path;
+  const cmd = path === '/api/run/start' ? 'start' : path === '/api/run/stage' ? 'stage' : path === '/api/run/resolve' ? 'resolve' : path === '/api/export' ? 'export' : undefined;
+  const payload = cmd ? { ...body, cmd } : body;
+  const res = await fetch(target, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
   const json = await res.json();
   if (!res.ok) throw new Error(json.error || res.statusText);
   return json;
