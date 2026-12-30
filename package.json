@@ -1,0 +1,16 @@
+{
+  "name": "closebook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Month-end reconciliation agent that proves every match or abstains",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "generate": "node scripts/generate_dataset.js",
+    "bench": "node scripts/benchmark.js",
+    "test": "node --test test/"
+  }
+}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Closebook — month-end close, with proof</title>
+<meta name="description" content="An agent that reconciles a month of bank activity against the books, proves every match against the source rows, and abstains instead of guessing." />
+<link rel="stylesheet" href="/styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230e1013'/><path d='M28 70V30h14l16 24V30h14v40H58L42 46v24z' fill='%23e9b44c'/></svg>" />
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark">C</span>
+    <div>
+      <h1>Closebook</h1>
+      <p>Month-end close, with proof.</p>
+    </div>
+  </div>
+  <div class="runbar">
+    <span class="chip" id="datasetChip">loading ledger…</span>
+    <button id="runBtn" class="primary">Run the close</button>
+    <span id="status" class="status idle">idle</span>
+  </div>
+</header>
+
+<main>
+  <section class="rail">
+    <h2>Pipeline</h2>
+    <ol id="stages" class="stages"></ol>
+    <h2>This run</h2>
+    <dl class="metrics" id="metrics">
+      <div><dt>Lines closed</dt><dd id="mCoverage">—</dd></div>
+      <div><dt>Verified precision</dt><dd id="mPrecision">—</dd></div>
+      <div><dt>Exceptions caught</dt><dd id="mRecall">—</dd></div>
+      <div><dt>Model calls</dt><dd id="mLlm">0</dd></div>
+      <div><dt>Tool calls</dt><dd id="mTools">0</dd></div>
+    </dl>
+    <div class="ledger-note">
+      <h3>Decisions ledger</h3>
+      <p id="ledgerNote">Aliases you confirm here are reused on the next run.</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <nav class="tabs" id="tabs">
+      <button data-view="trace" class="on">Agent trace</button>
+      <button data-view="matched">Matched</button>
+      <button data-view="exceptions">Exceptions <span id="excCount" class="badge">0</span></button>
+      <button data-view="verify">Verification</button>
+      <button data-view="exports">Exports</button>
+    </nav>
+
+    <div id="view-trace" class="view on">
+      <div id="trace" class="trace">
+        <div class="empty">
+          <p><strong>Nothing has run yet.</strong></p>
+          <p>The close takes about twenty seconds. Every line the agent touches is written here with the tool it called, the evidence it got back and the decision it reached.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="view-matched" class="view">
+      <table class="grid" id="matchedTable"><thead><tr><th>Line</th><th>Date</th><th>Settles</th><th class="num">Amount</th><th>Found by</th><th>Checks</th></tr></thead><tbody></tbody></table>
+    </div>
+
+    <div id="view-exceptions" class="view">
+      <p class="hint">These lines were not closed on the agent's authority. Open one to see the evidence it collected, then approve, reject or leave it for the accountant.</p>
+      <div id="exceptionList" class="exceptions"></div>
+    </div>
+
+    <div id="view-verify" class="view">
+      <p class="hint">The verifier re-derives every claim from the source rows without seeing the matcher's score. A claim that fails a check is vetoed and becomes an exception.</p>
+      <div id="verifyList" class="exceptions"></div>
+    </div>
+
+    <div id="view-exports" class="view">
+      <p class="hint">Exports are generated from the run state in this browser, not from a template.</p>
+      <div class="export-row">
+        <button class="ghost" data-export="journal">Journal entries (CSV)</button>
+        <button class="ghost" data-export="close_pack">Close pack (HTML)</button>
+        <button class="ghost" data-export="ledger">Decisions ledger (JSONL)</button>
+      </div>
+      <pre id="summary" class="summary"></pre>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>Closebook · an agent that would rather ask than guess</span>
+  <a href="/architecture.html">How it works</a>
+</footer>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

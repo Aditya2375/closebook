@@ -1,0 +1,1888 @@
+{
+  "dataset": "ledgerworks-nov-2026",
+  "seed": 20261201,
+  "generated_for": "synthetic benchmark",
+  "counts": {
+    "sale_settled": 115,
+    "bill_paid": 91,
+    "split_payment": 10,
+    "batch_payment": 2,
+    "duplicate_payment": 2,
+    "short_payment": 3,
+    "customer_advance": 3,
+    "bank_charge": 6,
+    "unknown_payee": 2,
+    "near_miss": 1,
+    "reversal": 1
+  },
+  "lines": {
+    "TXN0001": {
+      "expected": "matched",
+      "docs": [
+        "INV-4101"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0002": {
+      "expected": "matched",
+      "docs": [
+        "INV-4102"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0003": {
+      "expected": "matched",
+      "docs": [
+        "INV-4105"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0004": {
+      "expected": "matched",
+      "docs": [
+        "INV-4107"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0005": {
+      "expected": "matched",
+      "docs": [
+        "INV-4109"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0006": {
+      "expected": "matched",
+      "docs": [
+        "INV-4110"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0007": {
+      "expected": "matched",
+      "docs": [
+        "INV-4111"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0008": {
+      "expected": "matched",
+      "docs": [
+        "INV-4112"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0009": {
+      "expected": "matched",
+      "docs": [
+        "INV-4113"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0010": {
+      "expected": "matched",
+      "docs": [
+        "INV-4114"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0011": {
+      "expected": "matched",
+      "docs": [
+        "INV-4115"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0012": {
+      "expected": "matched",
+      "docs": [
+        "INV-4116"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0013": {
+      "expected": "matched",
+      "docs": [
+        "INV-4118"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0014": {
+      "expected": "matched",
+      "docs": [
+        "INV-4119"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0015": {
+      "expected": "matched",
+      "docs": [
+        "INV-4120"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0016": {
+      "expected": "matched",
+      "docs": [
+        "INV-4121"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0017": {
+      "expected": "matched",
+      "docs": [
+        "INV-4123"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0018": {
+      "expected": "matched",
+      "docs": [
+        "INV-4124"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0019": {
+      "expected": "matched",
+      "docs": [
+        "INV-4125"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0020": {
+      "expected": "matched",
+      "docs": [
+        "INV-4126"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0021": {
+      "expected": "matched",
+      "docs": [
+        "INV-4127"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0022": {
+      "expected": "matched",
+      "docs": [
+        "INV-4128"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0023": {
+      "expected": "matched",
+      "docs": [
+        "INV-4129"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0024": {
+      "expected": "matched",
+      "docs": [
+        "INV-4130"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0025": {
+      "expected": "matched",
+      "docs": [
+        "INV-4132"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0026": {
+      "expected": "matched",
+      "docs": [
+        "INV-4133"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0027": {
+      "expected": "matched",
+      "docs": [
+        "INV-4134"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0028": {
+      "expected": "matched",
+      "docs": [
+        "INV-4135"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0029": {
+      "expected": "matched",
+      "docs": [
+        "INV-4136"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0030": {
+      "expected": "matched",
+      "docs": [
+        "INV-4137"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0031": {
+      "expected": "matched",
+      "docs": [
+        "INV-4138"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0032": {
+      "expected": "matched",
+      "docs": [
+        "INV-4139"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0033": {
+      "expected": "matched",
+      "docs": [
+        "INV-4140"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0034": {
+      "expected": "matched",
+      "docs": [
+        "INV-4141"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0035": {
+      "expected": "matched",
+      "docs": [
+        "INV-4142"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0036": {
+      "expected": "matched",
+      "docs": [
+        "INV-4143"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0037": {
+      "expected": "matched",
+      "docs": [
+        "INV-4144"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0038": {
+      "expected": "matched",
+      "docs": [
+        "INV-4145"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0039": {
+      "expected": "matched",
+      "docs": [
+        "INV-4146"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0040": {
+      "expected": "matched",
+      "docs": [
+        "INV-4147"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0041": {
+      "expected": "matched",
+      "docs": [
+        "INV-4148"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0042": {
+      "expected": "matched",
+      "docs": [
+        "INV-4150"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0043": {
+      "expected": "matched",
+      "docs": [
+        "INV-4151"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0044": {
+      "expected": "matched",
+      "docs": [
+        "INV-4152"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0045": {
+      "expected": "matched",
+      "docs": [
+        "INV-4153"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0046": {
+      "expected": "matched",
+      "docs": [
+        "INV-4155"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0047": {
+      "expected": "matched",
+      "docs": [
+        "INV-4156"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0048": {
+      "expected": "matched",
+      "docs": [
+        "INV-4157"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0049": {
+      "expected": "matched",
+      "docs": [
+        "INV-4158"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0050": {
+      "expected": "matched",
+      "docs": [
+        "INV-4159"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0051": {
+      "expected": "matched",
+      "docs": [
+        "INV-4160"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0052": {
+      "expected": "matched",
+      "docs": [
+        "INV-4161"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0053": {
+      "expected": "matched",
+      "docs": [
+        "INV-4162"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0054": {
+      "expected": "matched",
+      "docs": [
+        "INV-4163"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0055": {
+      "expected": "matched",
+      "docs": [
+        "INV-4164"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0056": {
+      "expected": "matched",
+      "docs": [
+        "INV-4165"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0057": {
+      "expected": "matched",
+      "docs": [
+        "INV-4166"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0058": {
+      "expected": "matched",
+      "docs": [
+        "INV-4167"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0059": {
+      "expected": "matched",
+      "docs": [
+        "INV-4168"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0060": {
+      "expected": "matched",
+      "docs": [
+        "INV-4169"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0061": {
+      "expected": "matched",
+      "docs": [
+        "INV-4171"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0062": {
+      "expected": "matched",
+      "docs": [
+        "INV-4174"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0063": {
+      "expected": "matched",
+      "docs": [
+        "INV-4175"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0064": {
+      "expected": "matched",
+      "docs": [
+        "INV-4176"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0065": {
+      "expected": "matched",
+      "docs": [
+        "INV-4178"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0066": {
+      "expected": "matched",
+      "docs": [
+        "INV-4180"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0067": {
+      "expected": "matched",
+      "docs": [
+        "INV-4181"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0068": {
+      "expected": "matched",
+      "docs": [
+        "INV-4182"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0069": {
+      "expected": "matched",
+      "docs": [
+        "INV-4183"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0070": {
+      "expected": "matched",
+      "docs": [
+        "INV-4184"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0071": {
+      "expected": "matched",
+      "docs": [
+        "INV-4185"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0072": {
+      "expected": "matched",
+      "docs": [
+        "INV-4187"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0073": {
+      "expected": "matched",
+      "docs": [
+        "INV-4188"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0074": {
+      "expected": "matched",
+      "docs": [
+        "INV-4189"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0075": {
+      "expected": "matched",
+      "docs": [
+        "INV-4190"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0076": {
+      "expected": "matched",
+      "docs": [
+        "INV-4192"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0077": {
+      "expected": "matched",
+      "docs": [
+        "INV-4193"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0078": {
+      "expected": "matched",
+      "docs": [
+        "INV-4194"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0079": {
+      "expected": "matched",
+      "docs": [
+        "INV-4195"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0080": {
+      "expected": "matched",
+      "docs": [
+        "INV-4196"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0081": {
+      "expected": "matched",
+      "docs": [
+        "INV-4198"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0082": {
+      "expected": "matched",
+      "docs": [
+        "INV-4201"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0083": {
+      "expected": "matched",
+      "docs": [
+        "INV-4202"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0084": {
+      "expected": "matched",
+      "docs": [
+        "INV-4204"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0085": {
+      "expected": "matched",
+      "docs": [
+        "INV-4205"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0086": {
+      "expected": "matched",
+      "docs": [
+        "INV-4206"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0087": {
+      "expected": "matched",
+      "docs": [
+        "INV-4207"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0088": {
+      "expected": "matched",
+      "docs": [
+        "INV-4208"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0089": {
+      "expected": "matched",
+      "docs": [
+        "INV-4211"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0090": {
+      "expected": "matched",
+      "docs": [
+        "INV-4212"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0091": {
+      "expected": "matched",
+      "docs": [
+        "INV-4213"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0092": {
+      "expected": "matched",
+      "docs": [
+        "INV-4217"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0093": {
+      "expected": "matched",
+      "docs": [
+        "INV-4218"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0094": {
+      "expected": "matched",
+      "docs": [
+        "INV-4219"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0095": {
+      "expected": "matched",
+      "docs": [
+        "INV-4220"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0096": {
+      "expected": "matched",
+      "docs": [
+        "INV-4222"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0097": {
+      "expected": "matched",
+      "docs": [
+        "INV-4224"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0098": {
+      "expected": "matched",
+      "docs": [
+        "INV-4225"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0099": {
+      "expected": "matched",
+      "docs": [
+        "INV-4226"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0100": {
+      "expected": "matched",
+      "docs": [
+        "INV-4227"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0101": {
+      "expected": "matched",
+      "docs": [
+        "INV-4228"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0102": {
+      "expected": "matched",
+      "docs": [
+        "INV-4229"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0103": {
+      "expected": "matched",
+      "docs": [
+        "INV-4230"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0104": {
+      "expected": "matched",
+      "docs": [
+        "INV-4231"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0105": {
+      "expected": "matched",
+      "docs": [
+        "INV-4232"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0106": {
+      "expected": "matched",
+      "docs": [
+        "INV-4233"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0107": {
+      "expected": "matched",
+      "docs": [
+        "INV-4234"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0108": {
+      "expected": "matched",
+      "docs": [
+        "INV-4235"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0109": {
+      "expected": "matched",
+      "docs": [
+        "INV-4236"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0110": {
+      "expected": "matched",
+      "docs": [
+        "INV-4237"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0111": {
+      "expected": "matched",
+      "docs": [
+        "INV-4238"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0112": {
+      "expected": "matched",
+      "docs": [
+        "INV-4239"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0113": {
+      "expected": "matched",
+      "docs": [
+        "INV-4241"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0114": {
+      "expected": "matched",
+      "docs": [
+        "INV-4242"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0115": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7701"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0116": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7702"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0117": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7703"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0118": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7704"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0119": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7705"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0120": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7706"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0121": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7707"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0122": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7709"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0123": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7710"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0124": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7712"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0125": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7713"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0126": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7714"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0127": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7715"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0128": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7716"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0129": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7717"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0130": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7718"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0131": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7719"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0132": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7720"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0133": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7721"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0134": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7722"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0135": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7723"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0136": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7724"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0137": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7725"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0138": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7727"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0139": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7728"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0140": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7729"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0141": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7730"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0142": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7731"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0143": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7734"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0144": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7736"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0145": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7737"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0146": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7738"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0147": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7739"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0148": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7740"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0149": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7741"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0150": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7742"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0151": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7743"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0152": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7744"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0153": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7748"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0154": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7750"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0155": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7752"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0156": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7754"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0157": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7755"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0158": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7757"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0159": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7758"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0160": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7759"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0161": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7760"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0162": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7761"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0163": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7762"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0164": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7763"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0165": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7764"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0166": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7765"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0167": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7766"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0168": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7767"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0169": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7768"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0170": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7770"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0171": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7771"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0172": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7772"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0173": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7773"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0174": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7774"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0175": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7775"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0176": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7776"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0177": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7777"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0178": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7779"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0179": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7781"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0180": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7782"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0181": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7783"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0182": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7784"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0183": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7785"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0184": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7786"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0185": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7787"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0186": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7788"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0187": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7789"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0188": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7790"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0189": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7791"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0190": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7792"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0191": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7793"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0192": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7795"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0193": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7797"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0194": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7799"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0195": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7800"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0196": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7801"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0197": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7804"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0198": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7805"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0199": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7806"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0200": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7807"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0201": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7808"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0202": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7809"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0203": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7810"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0204": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7811"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0205": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7812"
+      ],
+      "class": "bill_paid",
+      "note": ""
+    },
+    "TXN0206": {
+      "expected": "matched",
+      "docs": [
+        "INV-4106"
+      ],
+      "class": "split_payment",
+      "note": "part payment, balance later"
+    },
+    "TXN0207": {
+      "expected": "matched",
+      "docs": [
+        "INV-4106"
+      ],
+      "class": "split_payment",
+      "note": "balance payment"
+    },
+    "TXN0208": {
+      "expected": "matched",
+      "docs": [
+        "INV-4170"
+      ],
+      "class": "split_payment",
+      "note": "part payment, balance later"
+    },
+    "TXN0209": {
+      "expected": "matched",
+      "docs": [
+        "INV-4170"
+      ],
+      "class": "split_payment",
+      "note": "balance payment"
+    },
+    "TXN0210": {
+      "expected": "matched",
+      "docs": [
+        "INV-4199"
+      ],
+      "class": "split_payment",
+      "note": "part payment, balance later"
+    },
+    "TXN0211": {
+      "expected": "matched",
+      "docs": [
+        "INV-4199"
+      ],
+      "class": "split_payment",
+      "note": "balance payment"
+    },
+    "TXN0212": {
+      "expected": "matched",
+      "docs": [
+        "INV-4221"
+      ],
+      "class": "split_payment",
+      "note": "part payment, balance later"
+    },
+    "TXN0213": {
+      "expected": "matched",
+      "docs": [
+        "INV-4221"
+      ],
+      "class": "split_payment",
+      "note": "balance payment"
+    },
+    "TXN0214": {
+      "expected": "matched",
+      "docs": [
+        "INV-4122"
+      ],
+      "class": "split_payment",
+      "note": "part payment, balance later"
+    },
+    "TXN0215": {
+      "expected": "matched",
+      "docs": [
+        "INV-4122"
+      ],
+      "class": "split_payment",
+      "note": "balance payment"
+    },
+    "TXN0216": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7813",
+        "BILL-7814",
+        "BILL-7815"
+      ],
+      "class": "batch_payment",
+      "note": "one transfer, three bills"
+    },
+    "TXN0217": {
+      "expected": "matched",
+      "docs": [
+        "BILL-7816",
+        "BILL-7817",
+        "BILL-7818"
+      ],
+      "class": "batch_payment",
+      "note": "one transfer, three bills"
+    },
+    "TXN0218": {
+      "expected": "exception",
+      "docs": [
+        "BILL-7704"
+      ],
+      "class": "duplicate_payment",
+      "note": "same bill, second transfer"
+    },
+    "TXN0219": {
+      "expected": "exception",
+      "docs": [
+        "BILL-7717"
+      ],
+      "class": "duplicate_payment",
+      "note": "same bill, second transfer"
+    },
+    "TXN0220": {
+      "expected": "exception",
+      "docs": [
+        "INV-4186"
+      ],
+      "class": "short_payment",
+      "note": "deduction of 3351"
+    },
+    "TXN0221": {
+      "expected": "exception",
+      "docs": [
+        "INV-4210"
+      ],
+      "class": "short_payment",
+      "note": "deduction of 4016"
+    },
+    "TXN0222": {
+      "expected": "exception",
+      "docs": [
+        "INV-4223"
+      ],
+      "class": "short_payment",
+      "note": "deduction of 702"
+    },
+    "TXN0223": {
+      "expected": "exception",
+      "docs": [],
+      "class": "customer_advance",
+      "note": "no invoice on file yet"
+    },
+    "TXN0224": {
+      "expected": "exception",
+      "docs": [],
+      "class": "customer_advance",
+      "note": "no invoice on file yet"
+    },
+    "TXN0225": {
+      "expected": "exception",
+      "docs": [],
+      "class": "customer_advance",
+      "note": "no invoice on file yet"
+    },
+    "TXN0226": {
+      "expected": "classified",
+      "docs": [],
+      "class": "bank_charge",
+      "note": ""
+    },
+    "TXN0227": {
+      "expected": "classified",
+      "docs": [],
+      "class": "bank_charge",
+      "note": ""
+    },
+    "TXN0228": {
+      "expected": "classified",
+      "docs": [],
+      "class": "bank_charge",
+      "note": ""
+    },
+    "TXN0229": {
+      "expected": "classified",
+      "docs": [],
+      "class": "bank_charge",
+      "note": ""
+    },
+    "TXN0230": {
+      "expected": "classified",
+      "docs": [],
+      "class": "bank_charge",
+      "note": ""
+    },
+    "TXN0231": {
+      "expected": "classified",
+      "docs": [],
+      "class": "bank_charge",
+      "note": ""
+    },
+    "TXN0232": {
+      "expected": "exception",
+      "docs": [],
+      "class": "unknown_payee",
+      "note": "not in vendor master"
+    },
+    "TXN0233": {
+      "expected": "exception",
+      "docs": [],
+      "class": "unknown_payee",
+      "note": "not in vendor master"
+    },
+    "TXN0234": {
+      "expected": "exception",
+      "docs": [],
+      "class": "near_miss",
+      "note": "similar name, different account"
+    },
+    "TXN0235": {
+      "expected": "matched",
+      "docs": [
+        "INV-4103"
+      ],
+      "class": "sale_settled",
+      "note": ""
+    },
+    "TXN0236": {
+      "expected": "exception",
+      "docs": [
+        "INV-4103"
+      ],
+      "class": "reversal",
+      "note": "cheque bounced"
+    }
+  }
+}
